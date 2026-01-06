@@ -7,9 +7,6 @@ Quantum-Edge-Neuromorphic Engine
 
 QUENNE (Quantum-Edge-Neuromorphic Engine) is the world's first unified architecture for next-generation artificial intelligence, integrating quantum computing, neuromorphic processing, and 6G edge intelligence into a single cognitive continuum.
 
-<div align="center">
-  <img src="docs/images/quenne-architecture.png" alt="QUENNE Architecture" width="800"/>
-  <p><em>Figure: The Four-Layer QUENNE Cognitive Continuum</em></p>
 </div>📖 Table of Contents
 
 · Overview
